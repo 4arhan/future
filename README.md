@@ -30,6 +30,7 @@ After the first deploy, change `og:image` in `index.html` to the full address of
 | Section | What it does |
 | --- | --- |
 | Hero | An animated site plan drawn in the browser: solar array, batteries, EV canopy, data hall, robotics cell and academy. Each label links to its section. The Day and Night switch changes the whole page theme and plays a short dusk or dawn on the drawing. |
+| Why now | Three market forecasts, each linked to its source. Check them again before launch, because forecasts date quickly. |
 | Energy | Solar and storage services, with a chart of 24 hours on a solar-plus-storage site. Hover or use the arrow keys to read values, or open the table. |
 | Data centers | Services, an animated rack row, and typical rack power by cooling method. |
 | Robotics | An interactive robot arm. It follows the pointer, grips on press, and runs its own pick-and-place cycle when left alone. |

@@ -916,6 +916,35 @@ html.js .scene__callouts:not(.is-placed):not(.is-list) { visibility: hidden; pos
 
 /* 6. Sections -------------------------------------------------------------- */
 
+/* Why now: three sourced forecasts. The figures are the point of this band. */
+.whynow { background: var(--bg-2); }
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 clamp(1.5rem, 3vw, 3rem);
+}
+.fact {
+  display: grid;
+  align-content: start;
+  gap: .7rem;
+  padding-top: 1.4rem;
+  border-top: 2px solid var(--ink);
+}
+.fact__value {
+  font-size: clamp(2.6rem, 1.6rem + 3.6vw, 4.6rem);
+  font-weight: 640;
+  line-height: 1;
+  letter-spacing: -.03em;
+}
+.fact__label { font-size: var(--fs-lead); line-height: 1.45; color: var(--ink); max-width: 22em; text-wrap: pretty; }
+.fact__src { font-size: .84rem; color: var(--ink-3); max-width: 30em; }
+.fact__src a, .tracks__head a { color: var(--ink-2); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+.fact__src a:hover, .tracks__head a:hover { color: var(--ink); }
+.whynow__note { margin-top: clamp(1.75rem, 3vw, 2.5rem); font-size: .84rem; color: var(--ink-3); }
+@media (max-width: 860px) {
+  .facts { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; }
+}
+
 /* Pillars: energy and compute share one layout. */
 .pillar { border-top: 1px solid var(--line-soft); }
 .pillar--alt { background: var(--bg-2); border-top-color: transparent; }
