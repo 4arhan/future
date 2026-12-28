@@ -23,7 +23,7 @@ Any static host works, because the site is just files.
 - **Vercel or Netlify:** import this repository and accept the defaults. There is no build command and the output folder is the repository root.
 - **GitHub Pages:** in the repository settings, open Pages and deploy from the branch root.
 
-After the first deploy, change `og:image` in `index.html` to the full address of `assets/img/og.png` on your domain, so links shared on social media show the preview image.
+The site is live at https://hencefield.vercel.app, deployed by Vercel from this repository: every push to the production branch updates it. When you move to your own domain, change `og:url` and `og:image` in `index.html` to that domain so shared links keep showing the preview image.
 
 ## What is on the page
 
