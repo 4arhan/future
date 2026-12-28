@@ -1,10 +1,10 @@
-# Farwatt website
+# Hencefield website
 
 A one-page site for a company that builds solar farms, battery storage, data centers and robotic automation, and trains the technicians who run them.
 
 It is plain HTML, CSS and JavaScript. There is no build step and nothing to install.
 
-> **About the name.** "Farwatt" was picked because `farwatt.com` was unregistered when checked on 13 November 2026. Nobody has bought it for you: register it before you rely on it, and check trademarks in your country. The email address, the project figures and the Academy course lengths are still sample content. See [Make it yours](#make-it-yours).
+> **About the name.** "Hencefield" was picked because `hencefield.com` was unregistered when checked on 28 December 2026. Nobody has bought it for you: register it before you rely on it, and check trademarks in your country. The email address, the project figures and the Academy course lengths are still sample content. See [Make it yours](#make-it-yours).
 
 ## Preview it
 
@@ -43,9 +43,9 @@ After the first deploy, change `og:image` in `index.html` to the full address of
 
 ## Make it yours
 
-**Name.** Search `index.html` for `Farwatt` and replace it. The logo mark is the small `<svg class="brand__mark">` in the header and footer, and `assets/img/favicon.svg` is the browser tab icon.
+**Name.** Search `index.html` for `Hencefield` and replace it. The logo mark is the small `<svg class="brand__mark">` in the header and footer, and `assets/img/favicon.svg` is the browser tab icon.
 
-**Email address.** Search `index.html` for `hello@farwatt.example` and replace it with a real mailbox once you own the domain. It appears in the contact section and on the `<form>` tag.
+**Email address.** Search `index.html` for `hello@hencefield.example` and replace it with a real mailbox once you own the domain. It appears in the contact section and on the `<form>` tag.
 
 **Words and numbers.** All copy is in `index.html`. The two spec plates ("Typical project", "Typical hall"), the cooling ranges and the Academy course lengths are examples, so check each one against what you really offer.
 

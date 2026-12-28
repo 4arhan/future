@@ -1,4 +1,4 @@
-/* Farwatt — the technology horizon in the "What's next" section.
+/* Hencefield — the technology horizon in the "What's next" section.
    A half-circle with the sun at its center. Each numbered dot is one business
    from the lists below it: the wedge says which field it belongs to and the
    ring says how soon. The lists in index.html are the source: this script

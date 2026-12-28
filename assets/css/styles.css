@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Farwatt — site styles
+   Hencefield — site styles
    Layout concept: the hero is the site plan. Every section below it is a
    detail sheet for one tagged part of that plan (E energy, C compute,
    R robotics, T training).
@@ -527,6 +527,7 @@ button { cursor: pointer; }
   text-decoration: none;
   color: var(--ink);
 }
+.brand__mark { flex: none; }
 .brand__sun { fill: var(--sun); }
 .brand__field { fill: var(--ink); }
 .brand__name {
@@ -630,6 +631,13 @@ button { cursor: pointer; }
 }
 @media (max-width: 520px) {
   .hdr__cta { display: none; }
+}
+@media (max-width: 380px) {
+  .hdr__in { gap: .5rem; }
+  .hdr__tools { gap: .5rem; }
+  .brand__name { font-size: 1.08rem; }
+  .menubtn { padding: 0 .8rem; }
+  .menubtn__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 
 /* 5. Hero and site plan ---------------------------------------------------- */
@@ -1775,7 +1783,7 @@ html.js .track[hidden] { display: none; }
 .ftr__nav a:hover { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .25em; text-decoration-color: var(--sun); }
 .ftr__word {
   margin-top: clamp(2.5rem, 6vw, 5rem);
-  font-size: clamp(3.4rem, 17.6vw, 17.5rem);
+  font-size: clamp(2.6rem, 13.6vw, 13.6rem);
   font-stretch: var(--w-display);
   font-weight: 800;
   line-height: .8;
