@@ -1546,6 +1546,40 @@ html.js .track[hidden] { display: none; }
   .tracktab__name { font-size: 1.05rem; }
 }
 
+/* Ways to work with us: four arrangements, compared on the same three rows. */
+.models { background: var(--bg-2); }
+.modelgrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+.model {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: .8rem;
+  padding: clamp(1.1rem, 2vw, 1.6rem);
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-top: 3px solid var(--sun);
+  border-radius: 6px;
+  box-shadow: var(--shadow-card);
+}
+.model h3 { font-size: var(--fs-h3); font-stretch: 112%; font-weight: 700; line-height: 1.15; letter-spacing: -.012em; text-wrap: balance; }
+.model__sum { color: var(--ink-2); }
+.model__rows > div { display: grid; gap: .15rem; padding-block: .7rem; border-top: 1px solid var(--line-soft); }
+.model__rows dt {
+  font-size: var(--fs-label);
+  font-stretch: var(--w-label);
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.model__rows dd { font-weight: 560; line-height: 1.35; }
+.models__cta { margin-top: clamp(1.75rem, 3vw, 2.5rem); }
+@media (max-width: 1100px) { .modelgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .modelgrid { grid-template-columns: minmax(0, 1fr); } }
+
 /* Process */
 .steps {
   display: grid;

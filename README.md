@@ -38,6 +38,7 @@ The site is live at https://hencefield.vercel.app, deployed by Vercel from this 
 | What's next | Thirteen businesses the company is preparing for, from virtual power plants to indoor farms, on a half-circle chart that shows how soon each is expected. The chart is drawn from the lists in the HTML. |
 | Solar estimator | Sliders that turn a land area into capacity, yearly energy, homes supplied, CO₂ avoided and the data center load it could carry. |
 | Academy | Technician training: the four-step path, six tracks in a tab panel, and who it is for. |
+| Ways to work with us | Four arrangements compared side by side: build and hand over, power as a service, powered land, and run and staff. The ownership and payment terms are examples to replace with your real offer. |
 | How we work, Principles, Questions | Process, what "future-proof" means, and an FAQ. |
 | Contact | A form with validation. See below for how to connect it. |
 
