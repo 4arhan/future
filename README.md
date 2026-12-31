@@ -39,9 +39,10 @@ The site is live at https://hencefield.vercel.app, deployed by Vercel from this 
 | What's next | Thirteen businesses the company is preparing for, from virtual power plants to indoor farms, on a half-circle chart that shows how soon each is expected. The chart is drawn from the lists in the HTML. |
 | Solar estimator | Sliders that turn a land area into capacity, yearly energy, homes supplied, CO₂ avoided and the data center load it could carry. |
 | Academy | Technician training: the four-step path, six tracks in a tab panel, and who it is for. |
+| Who we work with | Six kinds of client, each with a link to the section that fits them. |
 | Ways to work with us | Four arrangements compared side by side: build and hand over, power as a service, powered land, and run and staff. The ownership and payment terms are examples to replace with your real offer. |
 | How we work, Principles, Questions | Process, what "future-proof" means, and an FAQ. |
-| Contact | A form with validation. See below for how to connect it. |
+| Contact | No form. One "Send us an email" button that opens the visitor's email app, with subject shortcuts and a Copy button for the address. |
 
 ## Look and photos
 
@@ -66,7 +67,7 @@ Each file was downloaded from `https://images.unsplash.com/<photo ID>`.
 
 **Name.** Search `index.html` for `Hencefield` and replace it. The logo mark is the small `<svg class="brand__mark">` in the header and footer, and `assets/img/favicon.svg` is the browser tab icon.
 
-**Email address.** Search `index.html` for `hello@hencefield.example` and replace it with a real mailbox once you own the domain. It appears in the contact section and on the `<form>` tag.
+**Email address.** Search `index.html` for `hello@hencefield.example` and replace every match with a real mailbox once you own the domain. It appears in the contact section (the address shown, the main button and each subject link) and on the "Email us" button in the footer.
 
 **Words and numbers.** All copy is in `index.html`. The two spec plates ("Typical project", "Typical hall"), the cooling ranges and the Academy course lengths are examples, so check each one against what you really offer.
 
@@ -76,23 +77,21 @@ Each file was downloaded from `https://images.unsplash.com/<photo ID>`.
 
 **Estimator assumptions.** They are named constants at the top of the estimator block in `assets/js/site.js`: 2 hectares per MWp, 4,000 kWh per home per year, 0.45 tonnes of CO₂ per MWh, a PUE of 1.2 and 90% battery efficiency. Change them to match your market, and update the sentence under the results in `index.html` to say the same thing.
 
-## Connect the contact form
+## How contact works
 
-A static site cannot send email by itself. Until you connect a form service, the form says so plainly and gives the visitor a ready-to-copy message addressed to you.
+There is no contact form. The contact section has one button, "Send us an email", which is a `mailto:` link. It opens the visitor's own email app with your address and a subject filled in, so nothing has to be connected to a form service and no visitor data passes through the site.
 
-To make it send:
-
-1. Create a form endpoint with a service such as Formspree, Basin or Getform, or write your own API route.
-2. Put its address in `data-endpoint` on the `<form id="contact-form">` tag in `index.html`.
-
-The form then posts the fields as JSON and shows "Message sent" only when the service confirms it.
+- The subject links under the button ("Solar and storage", "A data center" and so on) open the same email with that subject.
+- Buttons elsewhere on the page, such as "Join the waitlist", jump to the contact section and set the subject for the visitor.
+- "Ask for a real site study" under the solar estimator also puts the visitor's estimator numbers in the email text.
+- If the visitor has no email app set up, the button does nothing. The Copy button next to the address covers that case.
 
 ## Files
 
 ```
 index.html               All content
 assets/css/styles.css    All styles, with day and night themes
-assets/js/site.js        Theme switch, menu, scroll reveals, tabs, estimator, contact form
+assets/js/site.js        Theme switch, menu, scroll reveals, tabs, estimator, contact by email
 assets/js/charts.js      The 24-hour chart and the rack row
 assets/js/horizon.js     The "What's next" horizon chart
 assets/js/campus.js      The animated site plan in the hero

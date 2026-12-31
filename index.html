@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hencefield | Solar farms, data centers, robotics and technician training</title>
-<meta name="description" content="Hencefield designs, builds and operates solar farms, battery storage, data centers and robotic automation, and trains the technicians who keep them running.">
+<meta name="description" content="Hencefield builds and runs solar farms, battery storage, data centers and robot cells, offers power as a service and ready-to-build powered land, and trains technicians at its Academy.">
+<link rel="canonical" href="https://hencefield.vercel.app/">
 <meta name="theme-color" content="#07302E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hencefield | We build the sites the future runs on">
@@ -13,6 +14,9 @@
 <meta property="og:image" content="https://hencefield.vercel.app/assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Hencefield","url":"https://hencefield.vercel.app/","logo":"https://hencefield.vercel.app/assets/img/favicon.svg","description":"Builds and runs solar farms, battery storage, data centers and robotic automation, and trains technicians."}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
@@ -72,7 +76,7 @@
   <!-- ============ HERO ============ -->
   <section class="hero inv" aria-labelledby="hero-title">
     <div class="hero__media">
-      <img src="assets/img/photos/hero-solar-farm.jpg" alt="Rows of solar panels across green fields, seen from the air." width="1500" height="1100" fetchpriority="high">
+      <img src="assets/img/photos/hero-solar-farm.jpg" srcset="assets/img/photos/hero-solar-farm-900.jpg 900w, assets/img/photos/hero-solar-farm.jpg 1500w" sizes="(max-width: 900px) 100vw, 46vw" alt="Rows of solar panels across green fields, seen from the air." width="1500" height="1100" fetchpriority="high">
     </div>
     <div class="wrap hero__in">
       <div class="hero__copy">
@@ -169,17 +173,17 @@
         <p class="lead">Computing, electric transport and automation all draw on the same things: power, land and skilled people. All three are short. These forecasts are why we build them together.</p>
       </header>
       <ul class="facts">
-        <li class="fact rv">
+        <li class="fact fact--lime rv">
           <p class="fact__value">4 of 10</p>
           <p class="fact__label">of the US industries with the fastest projected job growth to 2035 are being driven by electricity demand from AI and data centers.</p>
           <p class="fact__src">Source: <a href="https://www.staffingindustry.com/news/global-daily-news/solar-wind-power-generators-expected-to-see-ai-fueled-job-surge">US Bureau of Labor Statistics, reported by Staffing Industry Analysts, August 2026</a></p>
         </li>
-        <li class="fact rv">
+        <li class="fact fact--sun rv">
           <p class="fact__value">+153%</p>
           <p class="fact__label">projected growth in US solar power generation jobs between 2025 and 2035. Wind is projected at +62% and geothermal at +32%.</p>
           <p class="fact__src">Source: <a href="https://www.staffingindustry.com/news/global-daily-news/solar-wind-power-generators-expected-to-see-ai-fueled-job-surge">US Bureau of Labor Statistics, reported by Staffing Industry Analysts, August 2026</a></p>
         </li>
-        <li class="fact rv">
+        <li class="fact fact--ink rv">
           <p class="fact__value">2×</p>
           <p class="fact__label">Worldwide sales of grid batteries are forecast to more than double in 2026, to nearly 983 GWh.</p>
           <p class="fact__src">Source: <a href="https://adi-analytics.com/2026/01/14/the-global-energy-transition-in-2026/">ADI Analytics, global energy transition outlook, January 2026</a></p>
@@ -561,7 +565,7 @@
           </li>
         </ul>
         <p class="estimate__notes">Assumes 2 hectares of land per MWp, <span id="out-yield">1,600</span> kWh per kWp per year, 4,000 kWh per home per year, 0.45 tonnes of CO₂ per MWh of grid power replaced, a data center PUE of 1.2 and 10% lost in battery storage.</p>
-        <a class="btn btn--line" href="#contact" data-topic="Solar and storage">Ask for a real site study</a>
+        <a class="btn btn--line" href="#contact" data-topic="Solar and storage" data-estimate>Ask for a real site study</a>
       </div>
     </div>
   </section>
@@ -755,6 +759,48 @@
     </div>
   </section>
 
+  <!-- ============ Who we work with ============ -->
+  <section class="sec audience" id="clients" aria-labelledby="clients-title">
+    <div class="wrap">
+      <header class="sec__head">
+        <h2 class="h2" id="clients-title">Who we <b>work with.</b></h2>
+        <p class="lead">Clients come to us from different starting points. Find the one closest to yours.</p>
+      </header>
+      <ul class="audgrid">
+        <li class="aud rv">
+          <h3>Landowners and farmers</h3>
+          <p>Earn a steady income from land that is hard to farm, or keep grazing and growing under raised solar panels.</p>
+          <a class="aud__link" href="#estimate">See what your land could produce</a>
+        </li>
+        <li class="aud rv">
+          <h3>Data center and AI developers</h3>
+          <p>Sites with power already secured, halls designed around cooling, and computing for rent while you build.</p>
+          <a class="aud__link" href="#compute">See data centers</a>
+        </li>
+        <li class="aud rv">
+          <h3>Factories and warehouses</h3>
+          <p>Rooftop solar, robot cells and fleet charging that cut costs on the site you already have.</p>
+          <a class="aud__link" href="#robotics">See robotics</a>
+        </li>
+        <li class="aud rv">
+          <h3>Utilities and energy investors</h3>
+          <p>Solar farms and grid batteries built to an agreed schedule, and older plants upgraded to produce more.</p>
+          <a class="aud__link" href="#energy">See energy</a>
+        </li>
+        <li class="aud rv">
+          <h3>Towns, schools and hospitals</h3>
+          <p>Lower power bills, backup for buildings that cannot go dark, and training places for local people.</p>
+          <a class="aud__link" href="#academy">See the Academy</a>
+        </li>
+        <li class="aud rv">
+          <h3>Telecom and remote operators</h3>
+          <p>Solar and batteries in place of diesel at towers, pumps and camps far from the grid.</p>
+          <a class="aud__link" href="#more">See more technology</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <!-- ============ Ways to work with us ============ -->
   <section class="sec models" id="models" aria-labelledby="models-title">
     <div class="wrap">
@@ -870,6 +916,14 @@
           <p>Yes. We add storage to existing solar, liquid cooling to existing halls and robots to existing lines.</p>
         </details>
         <details class="qa" name="faq">
+          <summary>What do I pay upfront for power as a service?</summary>
+          <p>Nothing for the equipment. We pay for the solar and batteries, install them and look after them. You pay for the electricity they produce, at a rate agreed before work starts.</p>
+        </details>
+        <details class="qa" name="faq">
+          <summary>Can you run a site you didn't build?</summary>
+          <p>Yes. We take on monitoring, maintenance and staffing for existing solar farms, battery yards and data halls, after an inspection so both sides know the condition of the site.</p>
+        </details>
+        <details class="qa" name="faq">
           <summary>Do I need experience to join the Academy?</summary>
           <p>No. The foundation modules start from the basics. If you already hold an electrical or mechanical trade, you can move through them faster.</p>
         </details>
@@ -881,68 +935,44 @@
     </div>
   </section>
 
-  <!-- ============ Contact ============ -->
+  <!-- ============ Contact: one email button ============ -->
   <section class="sec contact inv" id="contact" aria-labelledby="contact-title">
     <div class="wrap contact__grid">
       <header class="contact__head">
         <h2 class="h2" id="contact-title">Tell us what you <b>want to build.</b></h2>
-        <p class="lead">Land you want to put to work, a data hall that needs power, a line to automate or a team to train. Start here.</p>
-        <div class="direct">
-          <p class="direct__label">Or write to us</p>
-          <p class="direct__row">
-            <span class="direct__addr" id="contact-email">hello@hencefield.example</span>
-            <button class="textbtn" type="button" data-copy="#contact-email">Copy</button>
-          </p>
-        </div>
+        <p class="lead">Land you want to put to work, a data hall that needs power, a line to automate or a team to train. One email starts it.</p>
       </header>
 
-      <form class="form" id="contact-form" novalidate data-endpoint="" data-email="hello@hencefield.example">
-        <div class="form__row">
-          <div class="field">
-            <label for="f-name">Your name</label>
-            <input type="text" id="f-name" name="name" autocomplete="name" required>
-            <p class="field__err" id="f-name-err" hidden>Enter your name.</p>
-          </div>
-          <div class="field">
-            <label for="f-email">Email</label>
-            <input type="email" id="f-email" name="email" autocomplete="email" inputmode="email" required>
-            <p class="field__err" id="f-email-err" hidden>Enter an email address we can reply to.</p>
-          </div>
-        </div>
-        <div class="field">
-          <label for="f-org">Organization <span class="field__opt">optional</span></label>
-          <input type="text" id="f-org" name="organization" autocomplete="organization">
-        </div>
-        <fieldset class="field">
-          <legend>What is it about?</legend>
-          <div class="chips">
-            <input type="radio" name="topic" id="f-topic-1" value="Solar and storage" checked><label for="f-topic-1">Solar and storage</label>
-            <input type="radio" name="topic" id="f-topic-2" value="A data center"><label for="f-topic-2">A data center</label>
-            <input type="radio" name="topic" id="f-topic-3" value="Robotics"><label for="f-topic-3">Robotics</label>
-            <input type="radio" name="topic" id="f-topic-4" value="A place at the Academy"><label for="f-topic-4">A place at the Academy</label>
-            <input type="radio" name="topic" id="f-topic-5" value="Training for my team"><label for="f-topic-5">Training for my team</label>
-            <input type="radio" name="topic" id="f-topic-6" value="Something else"><label for="f-topic-6">Something else</label>
-          </div>
-        </fieldset>
-        <div class="field">
-          <label for="f-msg">Your message</label>
-          <textarea id="f-msg" name="message" rows="5" required></textarea>
-          <p class="field__err" id="f-msg-err" hidden>Tell us a little about what you need.</p>
-        </div>
-        <div class="form__end">
-          <button class="btn btn--primary" type="submit">Send message <svg class="btn__arrow" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 10h13M11 5l5 5-5 5"/></svg></button>
-        </div>
+      <div class="mailcard" id="mailcard">
+        <p class="mailcard__label">Write to us at</p>
+        <p class="mailcard__addr">
+          <span id="contact-email">hello@hencefield.example</span>
+          <button class="textbtn" type="button" data-copy="#contact-email">Copy</button>
+        </p>
+        <a class="btn btn--primary btn--lg" id="mail-main" href="mailto:hello@hencefield.example?subject=Hello%20Hencefield">Send us an email <svg class="btn__arrow" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a>
+        <p class="mailcard__note" id="mail-note" hidden>Your estimator numbers will be added to the email.</p>
+        <p class="mailcard__hint">The button opens your email app with our address filled in. If nothing opens, copy the address instead.</p>
+        <h3 class="mailcard__sub">Or start with a subject</h3>
+        <ul class="topics" id="mail-topics">
+            <li><a class="topic" href="mailto:hello@hencefield.example?subject=Solar%20and%20storage" data-subject="Solar and storage">Solar and storage</a></li>
+            <li><a class="topic" href="mailto:hello@hencefield.example?subject=A%20data%20center" data-subject="A data center">A data center</a></li>
+            <li><a class="topic" href="mailto:hello@hencefield.example?subject=Robotics" data-subject="Robotics">Robotics</a></li>
+            <li><a class="topic" href="mailto:hello@hencefield.example?subject=Land%20or%20a%20ready%20site" data-subject="Land or a ready site">Land or a ready site</a></li>
+            <li><a class="topic" href="mailto:hello@hencefield.example?subject=A%20place%20at%20the%20Academy" data-subject="A place at the Academy">A place at the Academy</a></li>
+            <li><a class="topic" href="mailto:hello@hencefield.example?subject=Training%20for%20my%20team" data-subject="Training for my team">Training for my team</a></li>
+            <li><a class="topic" href="mailto:hello@hencefield.example?subject=Something%20else" data-subject="Something else">Something else</a></li>
+        </ul>
+      </div>
 
-        <div class="form__result" id="form-result" role="status" tabindex="-1" hidden>
-          <h3 id="form-result-title"></h3>
-          <p id="form-result-text"></p>
-          <pre class="form__draft" id="form-draft" tabindex="0"></pre>
-          <div class="form__resultactions">
-            <button class="btn btn--line btn--sm" type="button" data-copy="#form-draft">Copy message</button>
-            <a class="textbtn" id="form-mailto" href="mailto:hello@hencefield.example">Open in your email app</a>
-          </div>
-        </div>
-      </form>
+      <div class="tips">
+        <h3 class="tips__title">Four things that help us reply quickly</h3>
+        <ul class="ticks">
+          <li>Where the land, building or site is</li>
+          <li>Roughly how big: hectares, megawatts, racks or people</li>
+          <li>When you would like it running</li>
+          <li>A phone number, if you prefer a call back</li>
+        </ul>
+      </div>
     </div>
   </section>
 </main>
@@ -959,6 +989,7 @@
           <span class="brand__name">Hencefield</span>
         </a>
         <p>Solar farms, data centers and robotics, with the people to run them.</p>
+        <a class="btn btn--line btn--sm" href="mailto:hello@hencefield.example?subject=Hello%20Hencefield">Email us</a>
       </div>
       <nav class="ftr__nav" aria-label="Footer">
         <div>
@@ -985,6 +1016,7 @@
           <h2>Company</h2>
           <ul>
             <li><a href="#why-now">Why now</a></li>
+            <li><a href="#clients">Who we work with</a></li>
             <li><a href="#models">Ways to work with us</a></li>
             <li><a href="#process">How we work</a></li>
             <li><a href="#principles">Principles</a></li>

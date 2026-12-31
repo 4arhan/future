@@ -1,4 +1,4 @@
-/* Hencefield — page behaviour: theme, navigation, reveals, tabs, estimator, contact form.
+/* Hencefield — page behaviour: theme, navigation, reveals, tabs, estimator, contact by email.
    Each block is independent, so removing a section from the page never breaks another. */
 (function () {
   'use strict';
@@ -241,104 +241,54 @@
     });
   });
 
-  /* ---------- Contact form ----------
-     Set data-endpoint on the <form> to a service that accepts a JSON POST
-     (Formspree, Basin, your own API route) and messages are sent there.
-     While it is empty nothing can be sent, so the form says so plainly and
-     hands the visitor a ready-to-send draft instead. */
+  /* ---------- Contact by email ----------
+     There is no form. The main button is a mailto link. Links elsewhere on
+     the page that carry data-topic (for example "Join the waitlist") jump to
+     the contact section and put that topic in the button's subject line. */
   (function () {
-    var form = $('#contact-form');
-    if (!form) return;
-    var result = $('#form-result');
-    var title = $('#form-result-title');
-    var text = $('#form-result-text');
-    var draft = $('#form-draft');
-    var mailto = $('#form-mailto');
-    var endpoint = (form.getAttribute('data-endpoint') || '').trim();
-    var address = form.getAttribute('data-email') || '';
-    var fields = [
-      { el: $('#f-name'), err: $('#f-name-err'), ok: function (v) { return v.trim().length > 1; } },
-      { el: $('#f-email'), err: $('#f-email-err'), ok: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()); } },
-      { el: $('#f-msg'), err: $('#f-msg-err'), ok: function (v) { return v.trim().length > 4; } }
-    ];
-
-    function check(f, show) {
-      var valid = f.ok(f.el.value);
-      if (show || valid) {
-        f.el.setAttribute('aria-invalid', String(!valid));
-        f.err.hidden = valid;
-        if (!valid) f.el.setAttribute('aria-describedby', f.err.id); else f.el.removeAttribute('aria-describedby');
-      }
-      return valid;
+    var main = $('#mail-main');
+    var chips = $$('#mail-topics .topic');
+    if (!main) return;
+    function pick(subject) {
+      var chip = chips.filter(function (c) { return c.getAttribute('data-subject') === subject; })[0];
+      if (!chip) return;
+      main.setAttribute('href', chip.getAttribute('href'));
+      chips.forEach(function (c) { c.classList.toggle('is-picked', c === chip); });
     }
-    fields.forEach(function (f) {
-      f.el.addEventListener('blur', function () { if (f.el.value) check(f, true); });
-      f.el.addEventListener('input', function () { if (f.el.getAttribute('aria-invalid') === 'true') check(f, true); });
-    });
-
-    function show(heading, body, withDraft) {
-      title.textContent = heading;
-      text.textContent = body;
-      draft.hidden = !withDraft;
-      draft.parentElement.querySelector('.form__resultactions').hidden = !withDraft;
-      result.hidden = false;
-      result.focus();
-    }
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var bad = fields.filter(function (f) { return !check(f, true); });
-      if (bad.length) { bad[0].el.focus(); return; }
-
-      var data = {
-        name: $('#f-name').value.trim(),
-        email: $('#f-email').value.trim(),
-        organization: $('#f-org').value.trim(),
-        topic: (form.querySelector('input[name="topic"]:checked') || {}).value || '',
-        message: $('#f-msg').value.trim()
-      };
-      var subject = 'Website message: ' + data.topic;
-      var body = [
-        'Name: ' + data.name,
-        'Email: ' + data.email,
-        data.organization ? 'Organization: ' + data.organization : null,
-        'About: ' + data.topic,
+    /* The estimator's link also carries its current numbers into the email. */
+    function estimateBody() {
+      function txt(id) { var el = document.getElementById(id); return el ? el.textContent.trim() : ''; }
+      var area = $('#calc-area');
+      if (!area) return '';
+      return [
+        'Hello Hencefield,',
         '',
-        data.message
-      ].filter(function (l) { return l !== null; }).join('\n');
-
-      draft.textContent = 'To: ' + address + '\nSubject: ' + subject + '\n\n' + body;
-      if (mailto) mailto.href = 'mailto:' + address + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-
-      if (!endpoint) {
-        show('Your message is ready, but it has not been sent.',
-          'This site is not connected to a mailbox yet. Copy the message below and email it to ' + address + '.', true);
-        return;
-      }
-
-      var btn = form.querySelector('[type="submit"]');
-      btn.disabled = true;
-      fetch(endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(data)
-      }).then(function (res) {
-        if (!res.ok) throw new Error('Request failed');
-        form.reset();
-        show('Message sent.', 'Thanks, ' + data.name + '. We will reply to ' + data.email + '.', false);
-      }).catch(function () {
-        show('We could not send that.', 'Check your connection and try again, or copy the message below and email it to ' + address + '.', true);
-      }).then(function () { btn.disabled = false; });
+        'I tried the solar estimator on your website with these numbers:',
+        '- Land: ' + area.value + ' hectares',
+        '- Sunshine: ' + txt('out-yield') + ' kWh per kWp per year',
+        '- Estimated size: ' + txt('out-mwp') + ' MWp, about ' + txt('out-gwh') + ' GWh a year',
+        '',
+        'The site is in: ',
+        '',
+        'Please tell me what a real site study would involve.'
+      ].join('\r\n');
+    }
+    var note = $('#mail-note');
+    $$('a[data-topic]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        pick(a.getAttribute('data-topic'));
+        var withNumbers = a.hasAttribute('data-estimate');
+        if (withNumbers) {
+          var body = estimateBody();
+          if (body) main.setAttribute('href', main.getAttribute('href') + '&body=' + encodeURIComponent(body));
+        }
+        if (note) note.hidden = !withNumbers;
+      });
+    });
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () { if (note) note.hidden = true; });
     });
   })();
-
-  /* Links such as "Join the waitlist" pre-select a topic in the contact form. */
-  $$('a[data-topic]').forEach(function (a) {
-    a.addEventListener('click', function () {
-      var want = a.getAttribute('data-topic');
-      $$('input[name="topic"]').forEach(function (r) { if (r.value === want) r.checked = true; });
-    });
-  });
 
   var year = $('#year');
   if (year) year.textContent = String(new Date().getFullYear());

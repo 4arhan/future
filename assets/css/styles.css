@@ -963,28 +963,32 @@ html.js .scene__callouts:not(.is-placed):not(.is-list) { visibility: hidden; pos
 .facts {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0 clamp(1.5rem, 3vw, 3rem);
+  gap: 1rem;
 }
 .fact {
   display: grid;
   align-content: start;
-  gap: .7rem;
-  padding-top: 1.4rem;
-  border-top: 2px solid var(--ink);
+  gap: .8rem;
+  padding: clamp(1.4rem, 2.6vw, 2.25rem);
+  border-radius: calc(var(--radius-card) + 6px);
 }
+.fact--lime { background: var(--lime); color: var(--on-lime); }
+.fact--sun { background: var(--sun); color: var(--on-sun); }
+.fact--ink { background: var(--inv-bg); color: var(--paper); }
 .fact__value {
   font-size: clamp(2.6rem, 1.6rem + 3.6vw, 4.6rem);
   font-weight: 640;
   line-height: 1;
   letter-spacing: -.03em;
 }
-.fact__label { font-size: var(--fs-lead); line-height: 1.45; color: var(--ink); max-width: 22em; text-wrap: pretty; }
-.fact__src { font-size: .84rem; color: var(--ink-3); max-width: 30em; }
-.fact__src a, .tracks__head a { color: var(--ink-2); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
-.fact__src a:hover, .tracks__head a:hover { color: var(--ink); }
+.fact__label { font-size: var(--fs-lead); line-height: 1.45; max-width: 22em; text-wrap: pretty; }
+.fact__src { font-size: .84rem; max-width: 30em; opacity: .92; }
+.fact__src a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+.tracks__head a { color: var(--ink-2); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+.tracks__head a:hover { color: var(--ink); }
 .whynow__note { margin-top: clamp(1.75rem, 3vw, 2.5rem); font-size: .84rem; color: var(--ink-3); }
 @media (max-width: 860px) {
-  .facts { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; }
+  .facts { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 }
 
 /* Pillars: energy and compute share one layout. */
@@ -1327,7 +1331,6 @@ html.js .chart__fallback { position: absolute; width: 1px; height: 1px; overflow
   color: var(--ink);
 }
 .field > legend { margin-bottom: .5rem; padding: 0; }
-.field__opt { margin-left: .35rem; font-weight: 500; font-size: .82rem; color: var(--ink-3); }
 .field__top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; }
 .field__top output { font-size: 1.02rem; font-weight: 680; font-variant-numeric: tabular-nums; }
 .field__scale { display: flex; justify-content: space-between; font-size: .78rem; color: var(--ink-3); font-variant-numeric: tabular-nums; }
@@ -1380,7 +1383,7 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.12); }
   border-radius: 999px;
   background: var(--surface);
 }
-.seg input, .chips input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.seg input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .seg label {
   display: grid;
   place-items: center;
@@ -1395,7 +1398,7 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.12); }
   transition: background-color .2s, color .2s;
 }
 .seg input:checked + label { background: var(--ink); color: var(--bg); }
-.seg input:focus-visible + label, .chips input:focus-visible + label { outline: 2px solid var(--focus); outline-offset: 2px; }
+.seg input:focus-visible + label { outline: 2px solid var(--focus); outline-offset: 2px; }
 
 .estimate__out { display: grid; gap: 1.5rem; justify-items: start; min-width: 0; }
 .stats {
@@ -1590,6 +1593,42 @@ html.js .track[hidden] { display: none; }
   .tracktab__name { font-size: 1.05rem; }
 }
 
+/* Who we work with: six starting points */
+.audience { border-top: 1px solid var(--line-soft); }
+.audgrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.aud {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: .7rem;
+  padding: clamp(1.25rem, 2.2vw, 1.9rem);
+  background: var(--bg-2);
+  border-radius: var(--radius-card);
+  transition: background-color .25s;
+}
+.aud:hover { background: var(--lime); color: var(--on-lime); }
+.aud:hover p { color: var(--on-lime-2); }
+.aud:hover .aud__link { color: var(--on-lime); text-decoration-color: currentColor; }
+.aud h3 { font-size: var(--fs-h3); font-weight: 680; line-height: 1.15; letter-spacing: -.015em; text-wrap: balance; }
+.aud p { color: var(--ink-2); }
+.aud__link {
+  justify-self: start;
+  margin-top: .4rem;
+  font-size: .95rem;
+  font-weight: 620;
+  color: var(--sun-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: .28em;
+  text-decoration-color: var(--line);
+}
+.aud__link:hover { text-decoration-color: currentColor; }
+@media (max-width: 1000px) { .audgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .audgrid { grid-template-columns: minmax(0, 1fr); } }
+
 /* Ways to work with us: four arrangements, compared on the same three rows. */
 .models { background: var(--bg-2); }
 .modelgrid {
@@ -1743,16 +1782,20 @@ html.js .track[hidden] { display: none; }
   .faq__head, .faq__list { grid-column: 1 / -1; }
 }
 
-/* Contact */
+/* Contact: no form, one email button */
 .contact__grid {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-  gap: clamp(2rem, 6vw, 6rem);
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "head card" "tips card";
+  gap: 2rem clamp(2rem, 6vw, 6rem);
   align-items: start;
 }
-.contact__head { display: grid; gap: 1.4rem; }
-.direct { margin-top: 1rem; padding-top: 1.25rem; border-top: 1px solid var(--line); max-width: 26rem; }
-.direct__label {
+.contact__head { grid-area: head; display: grid; gap: 1.4rem; }
+.mailcard { grid-area: card; }
+.tips { grid-area: tips; padding-top: 1.4rem; border-top: 1px solid var(--line); max-width: 30rem; }
+.tips__title {
+  margin-bottom: .9rem;
   font-size: var(--fs-label);
   font-stretch: var(--w-label);
   font-weight: 650;
@@ -1760,80 +1803,58 @@ html.js .track[hidden] { display: none; }
   text-transform: uppercase;
   color: var(--ink-3);
 }
-.direct__row { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; margin-top: .4rem; }
-.direct__addr { font-size: 1.3rem; font-weight: 640; user-select: all; overflow-wrap: anywhere; }
-
-.form {
+.mailcard {
   display: grid;
-  gap: 1.35rem;
-  padding: clamp(1.25rem, 3.5vw, 2.5rem);
+  gap: 1rem;
+  justify-items: start;
+  padding: clamp(1.5rem, 3.5vw, 2.75rem);
   background: var(--surface);
   border: 1px solid var(--line-soft);
   border-radius: calc(var(--radius-card) + 6px);
 }
-.form__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.35rem 1rem; }
-.form input[type="text"], .form input[type="email"], .form textarea {
-  width: 100%;
-  min-height: 3.1rem;
-  padding: .75rem .9rem;
-  background: var(--bg);
-  border: 1.5px solid var(--line);
-  border-radius: var(--radius);
-  line-height: 1.4;
-  transition: border-color .2s;
+.mailcard__label {
+  font-size: var(--fs-label);
+  font-stretch: var(--w-label);
+  font-weight: 650;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--ink-3);
 }
-.form textarea { resize: vertical; min-height: 8rem; }
-.form input:hover, .form textarea:hover { border-color: var(--ink-3); }
-.form input:focus-visible, .form textarea:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; border-color: transparent; }
-.form [aria-invalid="true"] { border-color: var(--sun); }
-.field__err { font-size: .86rem; font-weight: 560; color: var(--sun-ink); }
-
-.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
-.chips label {
+.mailcard__addr { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; margin-top: -.5rem; }
+.mailcard__addr span { font-size: clamp(1.25rem, 1rem + 1.3vw, 1.9rem); font-weight: 620; letter-spacing: -.01em; user-select: all; overflow-wrap: anywhere; }
+.btn--lg { min-height: 3.9rem; padding-inline: 2.2rem; font-size: 1.12rem; }
+.mailcard .btn--primary { background: var(--lime); color: var(--on-lime); }
+.mailcard .btn--primary:hover { background: var(--paper); }
+.mailcard__note { font-size: var(--fs-small); font-weight: 600; color: var(--sun-ink); }
+.mailcard__note[hidden] { display: none; }
+.mailcard__hint { max-width: 30em; font-size: var(--fs-small); color: var(--ink-3); }
+.mailcard__sub {
+  width: 100%;
+  margin-top: .6rem;
+  padding-top: 1.3rem;
+  border-top: 1px solid var(--line);
+  font-size: 1.05rem;
+  font-weight: 640;
+}
+.topics { display: flex; flex-wrap: wrap; gap: .5rem; }
+.topic {
   display: inline-flex;
   align-items: center;
   min-height: 2.5rem;
-  padding: .35rem .95rem;
+  padding: .35rem 1rem;
   border: 1.5px solid var(--line);
   border-radius: 999px;
   font-size: .93rem;
   font-weight: 560;
-  cursor: pointer;
+  text-decoration: none;
   transition: background-color .2s, color .2s, border-color .2s;
 }
-.chips label:hover { border-color: var(--ink-3); }
-.chips input:checked + label { background: var(--sun); border-color: var(--sun); color: var(--on-sun); }
+.topic:hover { border-color: var(--ink); }
+.topic.is-picked { background: var(--sun); border-color: var(--sun); color: var(--on-sun); }
 
-.form__end { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
-.form__result {
-  display: grid;
-  gap: .8rem;
-  padding: 1.25rem;
-  border: 1.5px solid var(--sun);
-  border-radius: var(--radius);
-}
-.form__result h3 { font-size: 1.14rem; font-weight: 700; }
-.form__result p { color: var(--ink-2); }
-.form__draft {
-  margin: 0;
-  max-height: 14rem;
-  overflow: auto;
-  padding: .9rem 1rem;
-  background: var(--bg);
-  border-radius: var(--radius);
-  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  font-size: .84rem;
-  line-height: 1.5;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-}
-.form__resultactions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
-
+/* small screens: the button comes before the tips */
 @media (max-width: 900px) {
-  .contact__grid { grid-template-columns: minmax(0, 1fr); }
-}
-@media (max-width: 560px) {
-  .form__row { grid-template-columns: minmax(0, 1fr); }
+  .contact__grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; grid-template-areas: "head" "card" "tips"; }
 }
 
 /* 7. Footer ---------------------------------------------------------------- */
