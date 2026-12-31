@@ -33,34 +33,34 @@
     return [parseInt(h.substr(1, 2), 16), parseInt(h.substr(3, 2), 16), parseInt(h.substr(5, 2), 16), a === undefined ? 1 : a];
   }
   var DAY = {
-    ground: hx('#F7F9FA'), field: hx('#E2EBDD'), pad: hx('#E7ECF0'), road: hx('#D2D9E0'), mark: hx('#FFFFFF', 0.95),
-    slabS: hx('#BCC7D2'), slabE: hx('#D3DBE3'), under: hx('#0C1A2B', 0.2),
-    edge: hx('#0C1A2B', 0.46), edgeSoft: hx('#0C1A2B', 0.17),
-    top: hx('#FFFFFF'), east: hx('#EBEFF3'), south: hx('#CDD6DF'),
-    glass: hx('#8FBAD6'), win: hx('#A9CADF'), strip: hx('#19A7C2'),
+    ground: hx('#F8FAF6'), field: hx('#DDEBCF'), pad: hx('#E9EEE7'), road: hx('#D5DCD5'), mark: hx('#FFFFFF', 0.95),
+    slabS: hx('#BCC9C1'), slabE: hx('#D3DDD6'), under: hx('#0A2E2B', 0.2),
+    edge: hx('#0A2E2B', 0.46), edgeSoft: hx('#0A2E2B', 0.17),
+    top: hx('#FFFFFF'), east: hx('#EBF0EC'), south: hx('#CDD8D1'),
+    glass: hx('#8FBAD6'), win: hx('#A9CADF'), strip: hx('#16A08F'),
     panel: hx('#27468A'), panelHi: hx('#4470CC'), panelBack: hx('#16284F'), panelLine: hx('#FFFFFF', 0.3),
-    steel: hx('#8D9AA9'), dark: hx('#1D2B3F'),
-    accent: hx('#FF9F1C'), signal: hx('#19A7C2'), ok: hx('#2FB37A'),
-    robot: hx('#FF8A1F'), robotDark: hx('#B8590B'),
+    steel: hx('#8D9C97'), dark: hx('#123B38'),
+    accent: hx('#E4551F'), signal: hx('#16A08F'), ok: hx('#2FB37A'),
+    robot: hx('#F06A22'), robotDark: hx('#A8400E'),
     tree: hx('#8FBD9D'), treeDark: hx('#6BA182'), trunk: hx('#7B6C5C'),
-    car: hx('#FFFFFF'), carDark: hx('#C6D0D9'),
-    shadow: hx('#0C1A2B', 1), label: hx('#0C1A2B', 0.42), cable: hx('#0C1A2B', 0.2),
-    pin: hx('#0C1A2B'), pinText: hx('#FFFFFF')
+    car: hx('#FFFFFF'), carDark: hx('#C6D2CC'),
+    shadow: hx('#0A2E2B', 1), label: hx('#0A2E2B', 0.42), cable: hx('#0A2E2B', 0.2),
+    pin: hx('#0A2E2B'), pinText: hx('#FFFFFF')
   };
   var NIGHT = {
-    ground: hx('#111C30'), field: hx('#0F2230'), pad: hx('#16233B'), road: hx('#0B1525'), mark: hx('#5A6E96', 0.55),
-    slabS: hx('#0A1322'), slabE: hx('#0E192C'), under: hx('#000000', 0.5),
-    edge: hx('#9DB9E6', 0.36), edgeSoft: hx('#9DB9E6', 0.14),
-    top: hx('#22314F'), east: hx('#1B2944'), south: hx('#141F36'),
-    glass: hx('#7BE3F2'), win: hx('#FFD18A'), strip: hx('#7BE3F2'),
+    ground: hx('#0E3A36'), field: hx('#0C3F31'), pad: hx('#13453F'), road: hx('#072B28'), mark: hx('#6FA398', 0.55),
+    slabS: hx('#052320'), slabE: hx('#082C29'), under: hx('#000000', 0.5),
+    edge: hx('#A9DFCF', 0.36), edgeSoft: hx('#A9DFCF', 0.14),
+    top: hx('#20534D'), east: hx('#194843'), south: hx('#133B37'),
+    glass: hx('#8FE3CF'), win: hx('#FFD18A'), strip: hx('#8FE3CF'),
     panel: hx('#12244E'), panelHi: hx('#1A3166'), panelBack: hx('#0B1630'), panelLine: hx('#8CAAFF', 0.22),
-    steel: hx('#3D4D6A'), dark: hx('#060B15'),
-    accent: hx('#FFB347'), signal: hx('#6FDDEE'), ok: hx('#59E3A2'),
-    robot: hx('#FF9638'), robotDark: hx('#A8571A'),
-    tree: hx('#1E4141'), treeDark: hx('#153133'), trunk: hx('#2A303B'),
-    car: hx('#2C3D5E'), carDark: hx('#1D2A45'),
-    shadow: hx('#000000', 1), label: hx('#F1F0EA', 0.46), cable: hx('#9DB9E6', 0.22),
-    pin: hx('#F1F0EA'), pinText: hx('#0A1220')
+    steel: hx('#3F6963'), dark: hx('#031412'),
+    accent: hx('#FF8A4A'), signal: hx('#8FE3CF'), ok: hx('#7CF0B4'),
+    robot: hx('#FF7A30'), robotDark: hx('#A84A14'),
+    tree: hx('#1F4D3B'), treeDark: hx('#173C2F'), trunk: hx('#2A3A34'),
+    car: hx('#2A5650'), carDark: hx('#1C433E'),
+    shadow: hx('#000000', 1), label: hx('#F4F6EF', 0.46), cable: hx('#A9DFCF', 0.22),
+    pin: hx('#F4F6EF'), pinText: hx('#062725')
   };
   var KEYS = Object.keys(DAY);
   var C = {}, S = {}, blended = -1;

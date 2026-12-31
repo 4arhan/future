@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hencefield | Solar farms, data centers, robotics and technician training</title>
 <meta name="description" content="Hencefield designs, builds and operates solar farms, battery storage, data centers and robotic automation, and trains the technicians who keep them running.">
-<meta name="theme-color" content="#EDF1F4" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0A1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#07302E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hencefield | We build the sites the future runs on">
 <meta property="og:description" content="Solar farms, battery storage, data centers and robotic automation, with a training academy for the technicians who run them.">
@@ -70,52 +69,65 @@
 
 <main id="main">
 
-  <!-- ============ HERO: the site plan ============ -->
-  <section class="hero" aria-labelledby="hero-title">
+  <!-- ============ HERO ============ -->
+  <section class="hero inv" aria-labelledby="hero-title">
+    <div class="hero__media">
+      <img src="assets/img/photos/hero-solar-farm.jpg" alt="Rows of solar panels across green fields, seen from the air." width="1500" height="1100" fetchpriority="high">
+    </div>
     <div class="wrap hero__in">
       <div class="hero__copy">
         <p class="hero__kicker">Solar · Storage · Data centers · Robotics · Training</p>
-        <h1 class="hero__title" id="hero-title">We build the sites the future runs on.</h1>
+        <h1 class="hero__title" id="hero-title">We build the sites <b>the future runs on.</b></h1>
         <p class="hero__lead">Power and computing are in short supply. Hencefield builds the solar, storage, data centers and robots that add more, and trains the technicians who run them.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#contact">Start a project <svg class="btn__arrow" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a>
           <a class="btn btn--line" href="#academy">See the Academy</a>
         </div>
       </div>
-
-      <figure class="scene" id="scene">
-        <div class="scene__stage">
-          <canvas class="scene__canvas" id="campus" role="img" aria-label="Animated drawing of a Hencefield site seen from above at an angle. A solar array, battery containers, an EV charging canopy, a data hall, a robotics cell and a training academy sit on one plot, linked by power cables."></canvas>
-        </div>
-        <ul class="scene__callouts" id="callouts" aria-label="Areas of the site">
-          <li><a class="callout" href="#energy" data-zone="pv"><span class="callout__code">E1</span><span class="callout__name">Solar array</span></a></li>
-          <li><a class="callout" href="#energy" data-zone="bess"><span class="callout__code">E2</span><span class="callout__name">Battery storage</span></a></li>
-          <li><a class="callout" href="#more" data-zone="ev"><span class="callout__code">E3</span><span class="callout__name">EV charging</span></a></li>
-          <li><a class="callout" href="#compute" data-zone="hall"><span class="callout__code">C1</span><span class="callout__name">Data hall</span></a></li>
-          <li><a class="callout" href="#robotics" data-zone="robot"><span class="callout__code">R1</span><span class="callout__name">Robotics cell</span></a></li>
-          <li><a class="callout" href="#academy" data-zone="academy"><span class="callout__code">T1</span><span class="callout__name">Academy</span></a></li>
-        </ul>
-        <figcaption class="scene__bar">
-          <div class="scene__row">
-            <div class="daynight" role="group" aria-label="Time of day on the site">
-              <button class="daynight__btn" type="button" data-set-theme="light" aria-pressed="false">Day</button>
-              <button class="daynight__btn" type="button" data-set-theme="dark" aria-pressed="false">Night</button>
-            </div>
-            <p class="scene__note">Illustrative site</p>
-          </div>
-          <p class="scene__status" id="scene-status" aria-live="polite">
-            <span class="when-day">Solar is running the site and charging the batteries.</span>
-            <span class="when-night">The sun is down. The batteries are running the site.</span>
-          </p>
-        </figcaption>
-      </figure>
+    </div>
+    <div class="hero__strip">
+      <a class="hero__jump" href="#plan">
+        <span class="hero__jumptext">See a whole site, drawn live</span>
+        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><path d="M10 3v13M5 11l5 5 5-5"/></svg>
+      </a>
+      <p class="hero__striptext">Solar, batteries, a data hall, robots and a training academy on one plot.</p>
     </div>
   </section>
 
   <!-- ============ The four systems (legend for the plan above) ============ -->
-  <section class="systems" aria-labelledby="systems-title">
+  <section class="systems" id="plan" aria-labelledby="systems-title">
     <div class="wrap">
-      <h2 class="systems__title" id="systems-title">One site. Four systems that feed each other.</h2>
+      <header class="sec__head">
+        <h2 class="h2" id="systems-title">One site. <b>Four systems</b> that feed each other.</h2>
+        <p class="lead">This is an example site, drawn live. Switch between day and night to see how the batteries take over, and select any area to read more.</p>
+      </header>
+    <figure class="scene" id="scene">
+      <div class="scene__stage">
+        <canvas class="scene__canvas" id="campus" role="img" aria-label="Animated drawing of a Hencefield site seen from above at an angle. A solar array, battery containers, an EV charging canopy, a data hall, a robotics cell and a training academy sit on one plot, linked by power cables."></canvas>
+      </div>
+      <ul class="scene__callouts" id="callouts" aria-label="Areas of the site">
+        <li><a class="callout" href="#energy" data-zone="pv"><span class="callout__code">E1</span><span class="callout__name">Solar array</span></a></li>
+        <li><a class="callout" href="#energy" data-zone="bess"><span class="callout__code">E2</span><span class="callout__name">Battery storage</span></a></li>
+        <li><a class="callout" href="#more" data-zone="ev"><span class="callout__code">E3</span><span class="callout__name">EV charging</span></a></li>
+        <li><a class="callout" href="#compute" data-zone="hall"><span class="callout__code">C1</span><span class="callout__name">Data hall</span></a></li>
+        <li><a class="callout" href="#robotics" data-zone="robot"><span class="callout__code">R1</span><span class="callout__name">Robotics cell</span></a></li>
+        <li><a class="callout" href="#academy" data-zone="academy"><span class="callout__code">T1</span><span class="callout__name">Academy</span></a></li>
+      </ul>
+      <figcaption class="scene__bar">
+        <div class="scene__row">
+          <div class="daynight" role="group" aria-label="Time of day on the site">
+            <button class="daynight__btn" type="button" data-set-theme="light" aria-pressed="false">Day</button>
+            <button class="daynight__btn" type="button" data-set-theme="dark" aria-pressed="false">Night</button>
+          </div>
+          <p class="scene__note">Illustrative site</p>
+        </div>
+        <p class="scene__status" id="scene-status" aria-live="polite">
+          <span class="when-day">Solar is running the site and charging the batteries.</span>
+          <span class="when-night">The sun is down. The batteries are running the site.</span>
+        </p>
+      </figcaption>
+    </figure>
+
       <ul class="systems__list">
         <li>
           <a class="system" href="#energy">
@@ -153,7 +165,7 @@
   <section class="sec whynow" id="why-now" aria-labelledby="whynow-title">
     <div class="wrap">
       <header class="sec__head">
-        <h2 class="h2" id="whynow-title">Why this, and why now.</h2>
+        <h2 class="h2" id="whynow-title">Why this, <b>and why now.</b></h2>
         <p class="lead">Computing, electric transport and automation all draw on the same things: power, land and skilled people. All three are short. These forecasts are why we build them together.</p>
       </header>
       <ul class="facts">
@@ -182,8 +194,9 @@
     <div class="wrap pillar__grid">
       <header class="pillar__head">
         <p class="tag"><span class="code" aria-hidden="true">E</span> Energy</p>
-        <h2 class="h2" id="energy-title">Solar farms with storage built in.</h2>
+        <h2 class="h2" id="energy-title">Solar farms with <b>storage built in.</b></h2>
         <p class="lead">We take a solar project from the first land survey to the grid connection. Battery storage goes in from day one, so the power is still there after sunset.</p>
+        <figure class="photo"><img src="assets/img/photos/solar-panels.jpg" alt="Rows of solar panels under a blue sky." width="1200" height="800" loading="lazy" decoding="async"></figure>
         <div class="plate rv">
           <p class="plate__title">Typical project</p>
           <dl class="plate__rows">
@@ -260,8 +273,9 @@
     <div class="wrap pillar__grid">
       <header class="pillar__head">
         <p class="tag"><span class="code" aria-hidden="true">C</span> Compute</p>
-        <h2 class="h2" id="compute-title">Data centers that start with the power plan.</h2>
+        <h2 class="h2" id="compute-title">Data centers that start with <b>the power plan.</b></h2>
         <p class="lead">New computing capacity is held back by electricity and cooling. We design the hall around both from the first drawing, and put solar and storage on site where the land allows.</p>
+        <figure class="photo"><img src="assets/img/photos/data-hall.jpg" alt="Server racks with network cabling inside a data hall." width="1200" height="800" loading="lazy" decoding="async"></figure>
         <div class="plate rv">
           <p class="plate__title">Typical hall</p>
           <dl class="plate__rows">
@@ -359,10 +373,13 @@
   <!-- ============ R: ROBOTICS ============ -->
   <section class="sec robotics inv" id="robotics" aria-labelledby="robotics-title">
     <div class="wrap">
-      <header class="robotics__head">
+      <header class="robotics__head splithead">
+        <div class="splithead__text">
         <p class="tag"><span class="code" aria-hidden="true">R</span> Robotics</p>
-        <h2 class="h2" id="robotics-title">Robots that earn their floor space.</h2>
+        <h2 class="h2" id="robotics-title">Robots that <b>earn their floor space.</b></h2>
         <p class="lead">We put robot arms, cobots and autonomous machines to work on production lines and energy sites, including the crews that build solar farms. You get a cell that runs, and a team trained to run it.</p>
+        </div>
+        <figure class="photo"><img src="assets/img/photos/robot-line.jpg" alt="Orange robot arms working on car bodies on a factory line." width="1200" height="800" loading="lazy" decoding="async"></figure>
       </header>
 
       <div class="robotics__grid">
@@ -415,7 +432,7 @@
   <section class="sec more" id="more" aria-labelledby="more-title">
     <div class="wrap">
       <header class="sec__head">
-        <h2 class="h2" id="more-title">More of what a modern site needs.</h2>
+        <h2 class="h2" id="more-title">More of what a <b>modern site needs.</b></h2>
         <p class="lead">Each of these plugs into the same power, data and control systems, so you can add them on day one or in year ten.</p>
       </header>
       <ul class="index">
@@ -439,7 +456,7 @@
   <section class="sec horizon inv" id="next" aria-labelledby="next-title">
     <div class="wrap">
       <header class="sec__head">
-        <h2 class="h2" id="next-title">What we are getting ready for.</h2>
+        <h2 class="h2" id="next-title">What we are <b>getting ready for.</b></h2>
         <p class="lead">The same land, power and skills open the door to businesses that are only starting to scale. Some are growing fast today and some are years away. We leave room for them on every site, and we build them as they prove themselves.</p>
       </header>
 
@@ -493,7 +510,7 @@
   <section class="sec estimate" id="estimate" aria-labelledby="estimate-title">
     <div class="wrap estimate__grid">
       <header class="estimate__head">
-        <h2 class="h2" id="estimate-title">Sketch a solar farm.</h2>
+        <h2 class="h2" id="estimate-title">Sketch a <b>solar farm.</b></h2>
         <p class="lead">Move the sliders for a first rough picture of what a piece of land could do. A site study replaces every one of these numbers.</p>
 
         <form class="calc" id="calc" aria-label="Solar farm estimator">
@@ -555,7 +572,7 @@
       <div class="academy__banner">
         <div class="academy__bannertext">
           <p class="tag tag--onsun"><span class="code" aria-hidden="true">T</span> Training · Hencefield Academy</p>
-          <h2 class="h2 academy__title" id="academy-title">The future needs technicians.</h2>
+          <h2 class="h2 academy__title" id="academy-title">The future <b>needs technicians.</b></h2>
           <p class="lead">Every solar farm, data hall and robot cell needs skilled people to install it, commission it and keep it running. The Academy trains them for those jobs. You don't need a degree to start.</p>
           <div class="academy__actions">
             <a class="btn btn--ink" href="#contact" data-topic="A place at the Academy">Join the waitlist</a>
@@ -568,6 +585,12 @@
           <li><span class="path__n" aria-hidden="true">3</span><div><h3>Site placement</h3><p>Work on a real project beside an experienced technician.</p></div></li>
           <li><span class="path__n" aria-hidden="true">4</span><div><h3>Assessment and hiring</h3><p>A practical assessment, help with certification, and introductions to employers.</p></div></li>
         </ol>
+      </div>
+
+      <div class="academy__photos">
+        <figure class="photo"><img src="assets/img/photos/panel-install.jpg" alt="Gloved hands fitting a solar panel into its frame." width="1100" height="760" loading="lazy" decoding="async"></figure>
+        <figure class="photo"><img src="assets/img/photos/roof-install.jpg" alt="A technician lifting a solar panel into place on a roof." width="1100" height="760" loading="lazy" decoding="async"></figure>
+        <figure class="photo"><img src="assets/img/photos/tech-lab.jpg" alt="A technician working at a laptop beside an automation test rig." width="1100" height="760" loading="lazy" decoding="async"></figure>
       </div>
 
       <div class="tracks" id="tracks">
@@ -735,9 +758,12 @@
   <!-- ============ Ways to work with us ============ -->
   <section class="sec models" id="models" aria-labelledby="models-title">
     <div class="wrap">
-      <header class="sec__head">
-        <h2 class="h2" id="models-title">Four ways to work with us.</h2>
+      <header class="sec__head splithead">
+        <div class="splithead__text">
+        <h2 class="h2" id="models-title">Four ways to <b>work with us.</b></h2>
         <p class="lead">Some clients want to own what we build. Others want the power, the land or the people without the upfront cost. Pick the arrangement that suits your budget and your team.</p>
+        </div>
+        <figure class="photo"><img src="assets/img/photos/site-planning.jpg" alt="Two engineers, one in a high-visibility jacket, studying site drawings on a table." width="1200" height="800" loading="lazy" decoding="async"></figure>
       </header>
       <ul class="modelgrid">
         <li class="model rv">
@@ -785,7 +811,7 @@
   <section class="sec process" id="process" aria-labelledby="process-title">
     <div class="wrap">
       <header class="sec__head">
-        <h2 class="h2" id="process-title">From first call to a running site.</h2>
+        <h2 class="h2" id="process-title">From first call to <b>a running site.</b></h2>
         <p class="lead">One team stays with the project the whole way, so nothing is lost between the drawing and the handover.</p>
       </header>
       <ol class="steps">
@@ -802,7 +828,7 @@
   <section class="sec principles" id="principles" aria-labelledby="principles-title">
     <div class="wrap principles__grid">
       <header class="principles__head">
-        <h2 class="h2" id="principles-title">What <span class="nowrap">future-proof</span> means here.</h2>
+        <h2 class="h2" id="principles-title">What <b class="nowrap">future-proof</b> means here.</h2>
         <p class="lead">Technology will change faster than concrete. We build so the site can change with it.</p>
       </header>
       <ul class="principles__list">
@@ -820,7 +846,7 @@
   <section class="sec faq" id="faq" aria-labelledby="faq-title">
     <div class="wrap faq__grid">
       <header class="faq__head">
-        <h2 class="h2" id="faq-title">Questions people ask first.</h2>
+        <h2 class="h2" id="faq-title">Questions people <b>ask first.</b></h2>
       </header>
       <div class="faq__list">
         <details class="qa" name="faq">
@@ -859,7 +885,7 @@
   <section class="sec contact inv" id="contact" aria-labelledby="contact-title">
     <div class="wrap contact__grid">
       <header class="contact__head">
-        <h2 class="h2" id="contact-title">Tell us what you want to build.</h2>
+        <h2 class="h2" id="contact-title">Tell us what you <b>want to build.</b></h2>
         <p class="lead">Land you want to put to work, a data hall that needs power, a line to automate or a team to train. Start here.</p>
         <div class="direct">
           <p class="direct__label">Or write to us</p>

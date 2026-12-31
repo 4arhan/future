@@ -258,8 +258,8 @@
     var canvas = document.getElementById('racks');
     if (!canvas || !canvas.getContext) return;
     var ctx = canvas.getContext('2d');
-    var INK = '#F1F0EA', BODY = '#132338', SLED = '#1B3049', SLED_HI = '#243D5B';
-    var COLD = '#6FDDEE', WARM = '#FFB347', OK = '#59E3A2';
+    var INK = '#F4F6EF', BODY = '#0F3F3B', SLED = '#16524C', SLED_HI = '#1F6860';
+    var COLD = '#8FE3CF', WARM = '#FF8A4A', OK = '#C6E08F';
     var w = 0, h = 0, dpr = 1, racks = [], visible = false, raf = 0, lastFlip = 0;
 
     /* Small repeatable random, so the lights look the same on every load. */

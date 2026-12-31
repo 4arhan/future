@@ -29,7 +29,8 @@ The site is live at https://hencefield.vercel.app, deployed by Vercel from this 
 
 | Section | What it does |
 | --- | --- |
-| Hero | An animated site plan drawn in the browser: solar array, batteries, EV canopy, data hall, robotics cell and academy. Each label links to its section. The Day and Night switch changes the whole page theme and plays a short dusk or dawn on the drawing. |
+| Hero | A full-width photo band with the headline and a jump link to the site plan. |
+| One site, four systems | An animated site plan drawn in the browser: solar array, batteries, EV canopy, data hall, robotics cell and academy. Each label links to its section. The Day and Night switch changes the whole page theme and plays a short dusk or dawn on the drawing. |
 | Why now | Three market forecasts, each linked to its source. Check them again before launch, because forecasts date quickly. |
 | Energy | Solar and storage services, with a chart of 24 hours on a solar-plus-storage site. Hover or use the arrow keys to read values, or open the table. |
 | Data centers | Services, an animated rack row, and typical rack power by cooling method. |
@@ -41,6 +42,25 @@ The site is live at https://hencefield.vercel.app, deployed by Vercel from this 
 | Ways to work with us | Four arrangements compared side by side: build and hand over, power as a service, powered land, and run and staff. The ownership and payment terms are examples to replace with your real offer. |
 | How we work, Principles, Questions | Process, what "future-proof" means, and an FAQ. |
 | Contact | A form with validation. See below for how to connect it. |
+
+## Look and photos
+
+The visual style follows the direction of the Bentol consulting theme: deep green bands, an orange accent, lime highlights, rounded pill shapes and a photo-led hero. It was rebuilt from scratch in this site's own HTML and CSS. No code, images or other files from that theme are used, so no theme license is needed.
+
+The photos in `assets/img/photos/` come from Unsplash and are used under the Unsplash License, which allows free commercial use without credit. They are stock images, not pictures of Hencefield sites or staff, so replace them with your own as soon as you have some.
+
+| File | Unsplash photo ID |
+| --- | --- |
+| `hero-solar-farm.jpg` | `photo-1497435334941-8c899ee9e8e9` |
+| `solar-panels.jpg` | `photo-1508514177221-188b1cf16e9d` |
+| `data-hall.jpg` | `photo-1558494949-ef010cbdcc31` |
+| `robot-line.jpg` | `photo-1567789884554-0b844b597180` |
+| `panel-install.jpg` | `photo-1559302504-64aae6ca6b6d` |
+| `roof-install.jpg` | `photo-1624397640148-949b1732bb0a` |
+| `tech-lab.jpg` | `photo-1581091226825-a6a2a5aee158` |
+| `site-planning.jpg` | `photo-1581092446327-9b52bd1570c2` |
+
+Each file was downloaded from `https://images.unsplash.com/<photo ID>`.
 
 ## Make it yours
 
